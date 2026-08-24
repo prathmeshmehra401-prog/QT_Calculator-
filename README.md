@@ -1,2 +1,2 @@
-# QT_Calculator-
-We have made a Calculator using QT creator 
+# Calculator
+Calculator using qt creator which can perform basic calculation like addition, subtraction , multiplication ,divide and percentage..
